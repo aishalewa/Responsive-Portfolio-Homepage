@@ -72,7 +72,12 @@ header::before{
 }
 
 /* About me section */
+#about-me{
+   margin-bottom: 5em;
+}
+
 #about-me h2{
+    font-size: 2rem;
     font-weight: 300;
     padding-top: 1em;
 }
@@ -92,4 +97,65 @@ header::before{
     display: flex;
     justify-content:center;
     gap: 1em;
+}
+
+/* Projects/Cards section */
+.projects-container{
+    display: flex;
+    flex-direction: column;
+}
+
+.card{
+    width: 90%;
+    height: 80vh;
+    margin: 1em auto;
+    box-shadow: 0 15px 20px -5px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    /* justify-content:space-between; */
+}
+
+/* .project_img{
+    height: 50%;
+    object-fit: cover;
+    object-position: center;
+    
+} */
+.project_img{
+    flex-basis: 50%;
+    object-fit:cover;
+    
+   
+}
+
+.project_img img{
+    height: 100%;
+    
+    
+}
+
+
+
+.card ul{
+    display: flex;
+    gap: 1em;
+}
+
+.project-title-link{
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.project-title-link .bi{
+    font-size: 1em;
+    font-weight: 600;
+}
+
+.project-paragraph{
+    margin: 1em 1.5em;
+    text-align: justify;
 }
