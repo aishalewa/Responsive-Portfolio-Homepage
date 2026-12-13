@@ -1,5 +1,6 @@
 body{
     background-color: white;
+    text-align: center;
 }
 *{
     margin: 0;
@@ -43,4 +44,38 @@ header::before{
     margin: 1em auto;
 }
 
+.hero-text {
+    position: absolute;
+    bottom: 10px;
+    left: 0.5em;
+    color: white;
+    z-index: 1;
+    font-size: 4em;
+    font-weight: 300;
+    text-align: left;
+    /* line-height: 0.8em; */
+
+}
+
 /* About me section */
+#about-me h2{
+    font-weight: 300;
+    padding-top: 1em;
+}
+
+#about-me p{
+    width: 90%;
+    text-align: justify;
+    margin: 1em auto;
+}
+
+.bi {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.socials{
+    display: flex;
+    justify-content:center;
+    gap: 1em;
+}
