@@ -1,3 +1,46 @@
 body{
-    background-color: black;
+    background-color: white;
 }
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    overflow-x: hidden;
+
+}
+
+img{
+    width: 100%;
+}
+
+header{
+    position: relative;
+    isolation: isolate;
+    height: 100vh;
+    overflow: hidden;
+    /* background-color: pink; */
+}
+header img{
+    height: 100vh;
+     object-fit: cover;
+     object-position: center;
+    aspect-ratio: 4 / 5;
+}
+
+
+header::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #0796b3;
+    clip-path: polygon(0 0, 100% 0, 100% 40%, 0 100%);
+    z-index: -1;
+}
+
+.hero-image {
+    width: 90%;
+    margin: 1em auto;
+}
+
+/* About me section */
